@@ -1,4 +1,5 @@
-﻿try
+//вариант 8
+try
 {
     Console.Write("Введите n:");
     int n = int.Parse(Console.ReadLine());
